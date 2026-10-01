@@ -505,7 +505,6 @@ PRODUCT_PACKAGES += \
     audio.primary.holi \
     batterysecret \
     btaudio_offload_if \
-    c2_manifest_vendor.xml \
     camera.qcom \
     cdsprpcd \
     cnd \
