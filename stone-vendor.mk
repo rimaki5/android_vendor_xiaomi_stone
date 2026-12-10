@@ -71,8 +71,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/stone/proprietary/vendor/etc/camera/LDC_packdata_xiaomi_M17_Ofilm_3264x2448_20220608.dat:$(TARGET_COPY_OUT_VENDOR)/etc/camera/LDC_packdata_xiaomi_M17_Ofilm_3264x2448_20220608.dat \
     vendor/xiaomi/stone/proprietary/vendor/etc/camera/LDC_packdata_xiaomi_M17_Sunny_3264x2448_20220707.dat:$(TARGET_COPY_OUT_VENDOR)/etc/camera/LDC_packdata_xiaomi_M17_Sunny_3264x2448_20220707.dat \
     vendor/xiaomi/stone/proprietary/vendor/etc/camera/aivsModels1:$(TARGET_COPY_OUT_VENDOR)/etc/camera/aivsModels1 \
-    vendor/xiaomi/stone/proprietary/vendor/etc/camera/aivsParams:$(TARGET_COPY_OUT_VENDOR)/etc/camera/aivsParams \
     vendor/xiaomi/stone/proprietary/vendor/etc/camera/aivsParams2:$(TARGET_COPY_OUT_VENDOR)/etc/camera/aivsParams2 \
+    vendor/xiaomi/stone/proprietary/vendor/etc/camera/aivsParams:$(TARGET_COPY_OUT_VENDOR)/etc/camera/aivsParams \
     vendor/xiaomi/stone/proprietary/vendor/etc/camera/camxoverridesettings.txt:$(TARGET_COPY_OUT_VENDOR)/etc/camera/camxoverridesettings.txt \
     vendor/xiaomi/stone/proprietary/vendor/etc/camera/dualcam_bokeh_params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/dualcam_bokeh_params.json \
     vendor/xiaomi/stone/proprietary/vendor/etc/camera/golden_aac_s5kjn1_wide_ii.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/golden_aac_s5kjn1_wide_ii.bin \
@@ -227,9 +227,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/stone/proprietary/vendor/etc/qcril_database/upgrade/other/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/etc/qcril_database/upgrade/other/9_version_update_ecc_table.sql \
     vendor/xiaomi/stone/proprietary/vendor/etc/qdcm_calib_data_xiaomi_m17_38_0c_0a_fhd_dsc_video_dsi_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_xiaomi_m17_38_0c_0a_fhd_dsc_video_dsi_panel.xml \
     vendor/xiaomi/stone/proprietary/vendor/etc/sec_config:$(TARGET_COPY_OUT_VENDOR)/etc/sec_config \
-    vendor/xiaomi/stone/proprietary/vendor/etc/seccomp_policy/codec2.vendor.base-arm.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.base-arm.policy \
     vendor/xiaomi/stone/proprietary/vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.base-arm64.policy \
-    vendor/xiaomi/stone/proprietary/vendor/etc/seccomp_policy/codec2.vendor.ext-arm.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.ext-arm.policy \
     vendor/xiaomi/stone/proprietary/vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.ext-arm64.policy \
     vendor/xiaomi/stone/proprietary/vendor/etc/seccomp_policy/imsrtp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/imsrtp.policy \
     vendor/xiaomi/stone/proprietary/vendor/etc/seccomp_policy/qcrilnr@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qcrilnr@2.0.policy \
@@ -485,120 +483,69 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/stone/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin
 
 PRODUCT_PACKAGES += \
-    btaudio_offload_if \
-    eglSubDriverAndroid \
-    libEGL_adreno \
-    libGLESv1_CM_adreno \
-    libGLESv2_adreno \
-    libq3dtools_adreno \
-    libq3dtools_esx \
+    CACertService \
+    CneApp \
+    HotwordEnrollmentOKGoogleHEXAGON_WIDEBAND \
+    HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
+    IWlanService \
+    PowerOffAlarm \
+    QtiTelephony \
+    QtiTelephonyService \
+    STFlashTool \
+    SoterService \
+    TimeService \
+    adpl \
+    adsprpcd \
+    android.hardware.bluetooth@1.0-impl-qti \
+    android.hardware.bluetooth@1.0-service-qti \
+    android.hardware.drm@1.3-service.widevine \
+    android.hardware.gatekeeper@1.0-impl-qti \
+    android.hardware.gatekeeper@1.0-service-qti \
+    android.hardware.keymaster@4.1-service-qti \
     audio.primary.holi \
-    sound_trigger.primary.holi \
-    vendor.qti.hardware.bluetooth_audio@2.0-impl \
-    vendor.qti.hardware.bluetooth_audio@2.1-impl \
-    vulkan.adreno \
-    libC2D2 \
-    libCB \
-    libOpenCL \
-    libVkLayer_q3dtools \
-    liba2dpoffload \
-    libacdb-fts \
-    libacdbloader \
-    libacdbrtac \
-    libadiertac \
-    libadreno_app_profiles \
-    libadreno_utils \
-    libaudcal \
-    libaudio_log_utils \
-    libaudioconfigstore \
-    libaudioparsers \
-    libbatterylistener \
-    libbluetooth_audio_session_qti \
-    libbluetooth_audio_session_qti_2_1 \
-    libc2d30_bltlib \
-    libcamxexternalformatutils \
-    libcapiv2svacnn \
-    libcapiv2svarnn \
-    libcapiv2vop \
-    libcomprcapture \
-    libconfigdb \
-    libdiag \
-    libdsi_netctrl \
-    libdsutils \
-    libexthwplugin \
-    libgcs-calwrapper \
-    libgcs-ipc \
-    libgcs-osal \
-    libgcs \
-    libgpudataproducer \
-    libgsl \
-    libhdmiedid \
-    libhdmipassthru \
-    libhfp \
-    libidl \
-    libkcl \
-    libkernelmanager \
-    liblistensoundmodel2 \
-    libllvm-glnext \
-    libllvm-qcom \
-    libmdmdetect \
-    libmmosal_vendor \
-    libmulawdec \
-    libnetmgr \
-    libqcci_legacy \
-    libqcmaputils \
-    libqcodec2_base \
-    libqcodec2_basecodec \
-    libqcodec2_core \
-    libqcodec2_hooks \
-    libqcodec2_platform \
-    libqcodec2_utils \
-    libqcodec2_v4l2codec \
-    libqdi \
-    libqdp \
-    libqmi \
-    libqmi_cci \
-    libqmi_client_helper \
-    libqmi_client_qmux \
-    libqmi_common_so \
-    libqmi_csi \
-    libqmi_csvt_srvc \
-    libqmi_encdec \
-    libqmi_legacy \
-    libqmiservices \
-    libqrtr \
-    libqtigef \
-    libsndmonitor \
-    libspkrprot \
-    libssrec \
-    libthermalclient \
-    libxml \
-    libasphere \
-    libmisoundfx \
-    libshoebox \
-    vendor.qti.hardware.vpp@1.1 \
-    vendor.qti.hardware.vpp@1.2 \
-    vendor.qti.hardware.vpp@1.3 \
-    vendor.qti.hardware.vpp@2.0 \
-    libadm \
-    libdrc \
-    com.qti.flash.ktd2691 \
-    com.qti.sensor.m17_aac_ov02b10_macro \
-    com.qti.sensor.m17_aac_s5k3l6_front \
-    com.qti.sensor.m17_aac_s5kjn1_wide \
-    com.qti.sensor.m17_aac_sc202cs_depth \
-    com.qti.sensor.m17_ofilm_ov08d10_front \
-    com.qti.sensor.m17_ofilm_ov08d10_ultra \
-    com.qti.sensor.m17_ofilm_ov48b2q_wide \
-    com.qti.sensor.m17_qtech_s5k3l6_front \
-    com.qti.sensor.m17_sunny_ov08d10_front \
-    com.qti.sensor.m17_sunny_ov08d10_ultra \
-    com.qti.sensor.m17_sunny_s5kjn1_wide \
-    com.qti.sensor.m17_sunny_sc202cs_macro \
+    batterysecret \
+    btaudio_offload_if \
+    camera.qcom \
+    cdsprpcd \
+    cnd \
+    cnss-daemon \
+    com.android.hotwordenrollment.common.util \
     com.arcsoft.node.realtimebokeh \
+    com.dsi.ant@1.0-impl \
     com.qti.camx.chiiqutils \
+    com.qti.chi.override \
+    com.qti.chiusecaseselector \
+    com.qti.dpmframework \
     com.qti.eisv2 \
     com.qti.eisv3 \
+    com.qti.feature2.anchorsync \
+    com.qti.feature2.demux \
+    com.qti.feature2.derivedoffline \
+    com.qti.feature2.frameselect \
+    com.qti.feature2.fusion \
+    com.qti.feature2.generic \
+    com.qti.feature2.gs.cedros \
+    com.qti.feature2.gs.kamorta \
+    com.qti.feature2.gs.kodiak \
+    com.qti.feature2.gs.mannar \
+    com.qti.feature2.gs.sdm865 \
+    com.qti.feature2.gs.sm8350 \
+    com.qti.feature2.hdr \
+    com.qti.feature2.mcreprocrt \
+    com.qti.feature2.memcpy \
+    com.qti.feature2.mfsr \
+    com.qti.feature2.ml \
+    com.qti.feature2.mux \
+    com.qti.feature2.qcfa \
+    com.qti.feature2.rawhdr \
+    com.qti.feature2.realtimeserializer \
+    com.qti.feature2.rt \
+    com.qti.feature2.rtmcx \
+    com.qti.feature2.serializer \
+    com.qti.feature2.statsregeneration \
+    com.qti.feature2.stub \
+    com.qti.feature2.swmf \
+    com.qti.flash.ktd2691 \
     com.qti.hvx.addconstant \
     com.qti.hvx.binning \
     com.qti.node.customhwnode \
@@ -628,6 +575,23 @@ PRODUCT_PACKAGES += \
     com.qti.node.swpdpc \
     com.qti.node.swpreprocess \
     com.qti.node.swregistration \
+    com.qti.sensor.m17_aac_ov02b10_macro \
+    com.qti.sensor.m17_aac_s5k3l6_front \
+    com.qti.sensor.m17_aac_s5kjn1_wide \
+    com.qti.sensor.m17_aac_sc202cs_depth \
+    com.qti.sensor.m17_ofilm_ov08d10_front \
+    com.qti.sensor.m17_ofilm_ov08d10_ultra \
+    com.qti.sensor.m17_ofilm_ov48b2q_wide \
+    com.qti.sensor.m17_qtech_s5k3l6_front \
+    com.qti.sensor.m17_sunny_ov08d10_front \
+    com.qti.sensor.m17_sunny_ov08d10_ultra \
+    com.qti.sensor.m17_sunny_s5kjn1_wide \
+    com.qti.sensor.m17_sunny_sc202cs_macro \
+    com.qti.settings.kamorta \
+    com.qti.settings.kodiak \
+    com.qti.settings.mannar \
+    com.qti.settings.sdm865 \
+    com.qti.settings.sm8350 \
     com.qti.stats.aec \
     com.qti.stats.aecwrapper \
     com.qti.stats.aecxcore \
@@ -638,6 +602,7 @@ PRODUCT_PACKAGES += \
     com.qti.stats.awb \
     com.qti.stats.awbwrapper \
     com.qti.stats.cnndriver \
+    com.qti.stats.common \
     com.qti.stats.haf \
     com.qti.stats.hafoverride \
     com.qti.stats.pdlib \
@@ -648,45 +613,10 @@ PRODUCT_PACKAGES += \
     com.qtistatic.stats.af \
     com.qtistatic.stats.awb \
     com.qtistatic.stats.pdlib \
-    com.vidhance.node.processing \
-    libdepthmapwrapper_secure \
-    com.qti.chiusecaseselector \
-    com.qti.feature2.anchorsync \
-    com.qti.feature2.demux \
-    com.qti.feature2.derivedoffline \
-    com.qti.feature2.frameselect \
-    com.qti.feature2.fusion \
-    com.qti.feature2.generic \
-    com.qti.feature2.gs.cedros \
-    com.qti.feature2.gs.kamorta \
-    com.qti.feature2.gs.kodiak \
-    com.qti.feature2.gs.mannar \
-    com.qti.feature2.gs.sdm865 \
-    com.qti.feature2.gs.sm8350 \
-    com.qti.feature2.hdr \
-    com.qti.feature2.mcreprocrt \
-    com.qti.feature2.memcpy \
-    com.qti.feature2.mfsr \
-    com.qti.feature2.ml \
-    com.qti.feature2.mux \
-    com.qti.feature2.qcfa \
-    com.qti.feature2.rawhdr \
-    com.qti.feature2.realtimeserializer \
-    com.qti.feature2.rt \
-    com.qti.feature2.rtmcx \
-    com.qti.feature2.serializer \
-    com.qti.feature2.statsregeneration \
-    com.qti.feature2.stub \
-    com.qti.feature2.swmf \
-    com.qti.settings.kamorta \
-    com.qti.settings.kodiak \
-    com.qti.settings.mannar \
-    com.qti.settings.sdm865 \
-    com.qti.settings.sm8350 \
-    com.qti.stats.common \
     com.qualcomm.mcx.distortionmapper \
     com.qualcomm.mcx.linearmapper \
     com.qualcomm.mcx.policy.mfl \
+    com.qualcomm.qti.dpm.api@1.0 \
     com.qualcomm.qti.dpm.api@1.0_vendor \
     com.qualcomm.qti.imscmservice@1.0 \
     com.qualcomm.qti.imscmservice@2.0 \
@@ -697,48 +627,56 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.uceservice@2.1 \
     com.qualcomm.qti.uceservice@2.2 \
     com.qualcomm.qti.uceservice@2.3 \
+    com.vidhance.node.processing \
     deviceInfoServiceModuleNr \
+    diag-router \
+    dpmQmiMgr \
+    dpmapi \
+    dpmd \
+    dpmserviceapp \
+    dspservice \
+    eglSubDriverAndroid \
     eglSubDriverAndroid_202604 \
-    libEGL_adreno_202604 \
-    libGLESv1_CM_adreno_202604 \
-    libGLESv2_adreno_202604 \
-    libVkLayer_ADRENO_qprofiler \
-    libq3dtools_adreno_202604 \
-    libq3dtools_esx_202604 \
-    ftm_fm_lib \
-    android.hardware.bluetooth@1.0-impl-qti \
-    android.hardware.gatekeeper@1.0-impl-qti \
-    camera.qcom \
-    com.dsi.ant@1.0-impl \
-    com.qti.chi.override \
     fingerprint.fpc.default \
     fingerprint.goodix.default \
-    vendor.qti.gnss@4.0-impl \
-    vendor.qti.hardware.alarm@1.0-impl \
-    vendor.qti.hardware.bluetooth_sar@1.1-impl \
-    vendor.qti.hardware.btconfigstore@1.0-impl \
-    vendor.qti.hardware.btconfigstore@2.0-impl \
-    vendor.qti.hardware.capabilityconfigstore@1.0-impl \
-    vendor.qti.hardware.fm@1.0-impl \
-    vendor.qti.hardware.qseecom@1.0-impl \
-    vendor.qti.hardware.qteeconnector@1.0-impl \
-    vendor.qti.hardware.sensorscalibrate@1.0-impl \
-    vendor.qti.hardware.soter@1.0-impl \
+    fm_helium \
+    ftm_fm_lib \
+    hvdcp_opti \
+    ims \
+    ims_rtp_daemon \
+    imsdaemon \
+    init.qcom.sensors \
+    init.qti.chg_policy \
+    init.qti.qcv \
+    irsc_util \
     lib-imscommon \
     lib-imsdpl \
     lib-imsqimf \
     lib-imsrcsservice \
     lib-imsservice \
+    lib-imsvideocodec \
+    lib-imsvt \
     lib-imsvtcore \
+    lib-imsvtextutils \
+    lib-imsvtutils \
     lib-imsxml \
     lib-rtpcommon \
     lib-rtpcore \
     lib-rtpsl \
+    libC2D2 \
+    libCB \
+    libEGL_adreno \
+    libEGL_adreno_202604 \
+    libGLESv1_CM_adreno \
+    libGLESv1_CM_adreno_202604 \
+    libGLESv2_adreno \
+    libGLESv2_adreno_202604 \
     libGPQTEEC_vendor \
     libGPTEE_vendor \
     libGPreqcancel \
     libGPreqcancel_svc \
     libHalSuperSensorServer \
+    libOpenCL \
     libQSEEComAPI \
     libQTEEConnector_listener \
     libQTEEConnector_vendor \
@@ -748,7 +686,17 @@ PRODUCT_PACKAGES += \
     libSnpeHtpV69Stub \
     libSuperSensor \
     libSuperSensorCPU \
+    libVkLayer_ADRENO_qprofiler \
+    libVkLayer_q3dtools \
+    liba2dpoffload \
+    libacdb-fts \
+    libacdbloader \
+    libacdbrtac \
+    libadiertac \
+    libadm \
+    libadreno_app_profiles \
     libadreno_app_profiles_202604 \
+    libadreno_utils \
     libadreno_utils_202604 \
     libadsp_default_listener \
     libadsprpc \
@@ -769,14 +717,24 @@ PRODUCT_PACKAGES += \
     libarcsoft_supernight \
     libarcsoft_tricam_calibration \
     libarcsoft_tricam_verification \
+    libasphere \
+    libaudcal \
+    libaudio_log_utils \
+    libaudioconfigstore \
+    libaudioparsers \
+    libbatterylistener \
     libbitmlengine \
     libbitmlenginev2 \
+    libbluetooth_audio_session_qti \
+    libbluetooth_audio_session_qti_2_1 \
     libbtnv \
     libc++_shared \
+    libc2d30_bltlib \
     libcacertclient \
     libcamera_nn_stub \
     libcamera_scene \
     libcamerapostproc \
+    libcamxexternalformatutils \
     libcamxfacialfeatures \
     libcamxfdalgo \
     libcamxfdengine \
@@ -787,6 +745,9 @@ PRODUCT_PACKAGES += \
     libcamxswispiqmodule \
     libcamxswprocessalgo \
     libcamxtintlessalgo \
+    libcapiv2svacnn \
+    libcapiv2svarnn \
+    libcapiv2vop \
     libcdfw \
     libcdfw_remote_api \
     libcdsp_default_listener \
@@ -797,38 +758,69 @@ PRODUCT_PACKAGES += \
     libcneoplookup \
     libcneqmiutils \
     libcom.qti.chinodeutils \
+    libcomprcapture \
+    libconfigdb \
     libcpion \
     libcvp_common \
     libcvpcpuRev_skel \
     libdataitems \
+    libdepthmapwrapper_secure \
+    libdiag \
+    libdiag_system \
     libdisp-aba \
     libdisplayqos \
     libdisplayskuutils \
+    libdpmctmgr \
+    libdpmfdmgr \
+    libdpmframework \
     libdpmqmihal \
+    libdpmtcm \
     libdpps \
+    libdrc \
     libdrm_202604 \
     libdrmfs \
     libdrmtime \
+    libdsi_netctrl \
+    libdsutils \
     libembmsservice \
+    libexthwplugin \
     libfastcvdsp_stub \
     libfastcvopt \
+    libfm-hci \
+    libgcs \
+    libgcs-calwrapper \
+    libgcs-ipc \
+    libgcs-osal \
     libgf_ca \
     libgf_hal \
     libgoodixhwfingerprint \
+    libgpudataproducer \
     libgpudataproducer_202604 \
+    libgsl \
     libgsl_202604 \
+    libhdmiedid \
+    libhdmipassthru \
     libhdr_tm \
+    libhfp \
+    libidl \
+    libimscamera_jni \
+    libimsmedia_jni \
     libipebpsstriping \
     libipebpsstriping170 \
     libizat_client_api \
     libizat_core \
     libjnihelper \
     libjpege \
+    libkcl \
+    libkernelmanager \
     libkeymasterdeviceutils \
     libkeymasterprovision \
     libkeymasterutils \
     liblbs_core \
+    liblistensoundmodel2 \
+    libllvm-glnext \
     libllvm-glnext_202604 \
+    libllvm-qcom \
     libllvm-qgl \
     libloc_api_v02 \
     libloc_api_wds \
@@ -839,6 +831,7 @@ PRODUCT_PACKAGES += \
     liblowi_wifihal \
     liblqe \
     libmctfengine_stub \
+    libmdmdetect \
     libmdsprpc \
     libmfec \
     libmialgo_ai_vision \
@@ -849,6 +842,7 @@ PRODUCT_PACKAGES += \
     libminkdescriptor \
     libminksocket \
     libmiphone_capture_bokeh \
+    libmisoundfx \
     libmlipay \
     libmlipay@1.1 \
     libmm-color-convertor \
@@ -860,8 +854,11 @@ PRODUCT_PACKAGES += \
     libmmcamera_mfnr \
     libmmcamera_mfnr_t4 \
     libmmcamera_pdpc \
+    libmmosal_vendor \
     libmorpho_Lowlight \
     libmpbase \
+    libmulawdec \
+    libnetmgr \
     libnetmgr_common \
     libnetmgr_nr_fusion \
     libnetmgr_rmnet_ext \
@@ -877,9 +874,24 @@ PRODUCT_PACKAGES += \
     libpdnotifier \
     libperipheral_client \
     libpowercore \
+    libq3dtools_adreno \
+    libq3dtools_adreno_202604 \
+    libq3dtools_esx \
+    libq3dtools_esx_202604 \
     libqcbor \
     libqcc_file_agent \
+    libqcci_legacy \
+    libqcmaputils \
+    libqcodec2_base \
+    libqcodec2_basecodec \
+    libqcodec2_core \
+    libqcodec2_hooks \
     libqcodec2_mockfilter \
+    libqcodec2_platform \
+    libqcodec2_utils \
+    libqcodec2_v4l2codec \
+    libqcompostprocbundle \
+    libqcomvisualizer \
     libqcrilNr \
     libqcrilNrFramework \
     libqcrilNrLogger \
@@ -887,14 +899,28 @@ PRODUCT_PACKAGES += \
     libqcrilNrQtiMutex \
     libqcrildatactl \
     libqdcm-mode-parser \
+    libqdi \
+    libqdp \
     libqisl \
     libqll10 \
     libqllengine \
+    libqmi \
+    libqmi_cci \
+    libqmi_client_helper \
+    libqmi_client_qmux \
+    libqmi_common_so \
+    libqmi_csi \
+    libqmi_csvt_srvc \
+    libqmi_encdec \
+    libqmi_legacy \
     libqmiextservices \
+    libqmiservices \
+    libqrtr \
     libqrtrclient \
     libqsap_sdk \
     libqseed3 \
     libqsocket \
+    libqtigef \
     libqtikeymaster4 \
     librcc \
     librcmask \
@@ -921,8 +947,10 @@ PRODUCT_PACKAGES += \
     libsdsprpc \
     libsensorcal \
     libsensorslog \
+    libshoebox \
     libsnapdragoncolor-manager \
     libsnapdragoncolor-qdcm \
+    libsndmonitor \
     libsnpe_dsp_domains_v2 \
     libsns_device_mode_stub \
     libsns_fastRPC_util \
@@ -932,14 +960,17 @@ PRODUCT_PACKAGES += \
     libsnsdiaglog \
     libsoc_helper \
     libsoc_helper_jni \
+    libspkrprot \
     libssc \
     libssc_default_listener \
     libssd \
+    libssrec \
     libswregistrationalgo \
     libsynergy_loc_api \
     libsynx \
     libsystem_health_mon \
     libtfestriping \
+    libthermalclient \
     libthreadutils \
     libtime_genoff \
     libtinyxml2_1 \
@@ -951,28 +982,74 @@ PRODUCT_PACKAGES += \
     libvidhance_stabilizer \
     libwms \
     libwqe \
-    libwvhidl \
-    libxtadapter \
     libwvdrmengine \
+    libwvhidl \
+    libxml \
+    libxtadapter \
+    loc_launcher \
+    lowi-server \
+    manifest_android.hardware.drm@1.3-service.widevine.xml \
+    manifest_vendor.xiaomi.hardware.mlipay.xml \
+    mi_thermald \
+    mlid \
+    mlipayd@1.1 \
+    msm_irqbalance \
+    mutualex \
+    netmgrd \
+    pd-mapper \
+    pm-proxy \
+    pm-service \
+    port-bridge \
+    power_off_alarm \
+    ppd \
     qcrilMarshal \
+    qcrilNrd \
     qcrild_libqcrilnrutils \
+    qcrilhook \
+    qcrilmsgtunnel \
+    qdcmss \
+    qmipriod \
+    qrtr-cfg \
+    qrtr-lookup \
+    qrtr-ns \
+    qseecomd \
+    qti \
+    qtigetprop \
     qtiril-utils \
+    qtisetprop \
     qtiwakelock \
+    rmt_storage \
+    sensors.qti \
     sensors.ssc \
     sensors.touch.detect \
+    shsusrd \
+    sound_trigger.primary.holi \
+    sscrpcd \
+    ssgtzd \
+    tcmclient \
+    tftp_server \
+    time_daemon \
+    uimgbalibrary \
+    uimgbamanagerlibrary \
+    uimgbaservice \
+    uimservicelibrary \
     vendor.display.color@1.0 \
+    vendor.display.color@1.0-service \
     vendor.display.color@1.1 \
     vendor.display.color@1.2 \
     vendor.display.color@1.3 \
     vendor.display.color@1.4 \
     vendor.display.color@1.5 \
     vendor.display.postproc@1.0 \
+    vendor.qti.ImsRtpService-V1-ndk \
     vendor.qti.data.factory@2.0 \
     vendor.qti.data.factory@2.1 \
     vendor.qti.data.factory@2.2 \
     vendor.qti.data.factory@2.3 \
     vendor.qti.data.mwqem@1.0 \
     vendor.qti.data.slm@1.0 \
+    vendor.qti.diag.hal.service.xml \
+    vendor.qti.diaghal@1.0 \
     vendor.qti.diaghal@1.0_vendor \
     vendor.qti.esepowermanager@1.0 \
     vendor.qti.gnss@1.0 \
@@ -981,13 +1058,24 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss@2.0 \
     vendor.qti.gnss@2.1 \
     vendor.qti.gnss@3.0 \
-    vendor.qti.gnss@4.0-service \
     vendor.qti.gnss@4.0 \
+    vendor.qti.gnss@4.0-impl \
+    vendor.qti.gnss@4.0-service \
+    vendor.qti.gnss@4.0-service.xml \
     vendor.qti.hardware.alarm@1.0 \
+    vendor.qti.hardware.alarm@1.0-impl \
+    vendor.qti.hardware.alarm@1.0-service \
+    vendor.qti.hardware.bluetooth_audio@2.0-impl \
+    vendor.qti.hardware.bluetooth_audio@2.1-impl \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
+    vendor.qti.hardware.bluetooth_sar@1.1-impl \
+    vendor.qti.hardware.btconfigstore@1.0-impl \
+    vendor.qti.hardware.btconfigstore@2.0-impl \
     vendor.qti.hardware.cacert@1.0 \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
+    vendor.qti.hardware.capabilityconfigstore@1.0-impl \
+    vendor.qti.hardware.capabilityconfigstore@1.0-service \
     vendor.qti.hardware.cvp@1.0 \
     vendor.qti.hardware.data.cne.internal.api@1.0 \
     vendor.qti.hardware.data.cne.internal.constants@1.0 \
@@ -999,13 +1087,20 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.latency@1.0 \
     vendor.qti.hardware.data.lce@1.0 \
     vendor.qti.hardware.data.qmi@1.0 \
+    vendor.qti.hardware.dpmservice@1.0 \
     vendor.qti.hardware.dsp@1.0 \
     vendor.qti.hardware.embmssl@1.0 \
+    vendor.qti.hardware.fm@1.0 \
+    vendor.qti.hardware.fm@1.0-impl \
     vendor.qti.hardware.fm@1.0_vendor \
     vendor.qti.hardware.mwqemadapter@1.0 \
     vendor.qti.hardware.qccsyshal@1.0 \
     vendor.qti.hardware.qseecom@1.0 \
+    vendor.qti.hardware.qseecom@1.0-impl \
+    vendor.qti.hardware.qseecom@1.0-service \
     vendor.qti.hardware.qteeconnector@1.0 \
+    vendor.qti.hardware.qteeconnector@1.0-impl \
+    vendor.qti.hardware.qteeconnector@1.0-service \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
     vendor.qti.hardware.radio.ims@1.1 \
@@ -1036,18 +1131,47 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.uim_remote_client@1.2 \
     vendor.qti.hardware.radio.uim_remote_server@1.0 \
     vendor.qti.hardware.sensorscalibrate@1.0 \
+    vendor.qti.hardware.sensorscalibrate@1.0-impl \
+    vendor.qti.hardware.sensorscalibrate@1.0-service \
     vendor.qti.hardware.slmadapter@1.0 \
     vendor.qti.hardware.soter@1.0 \
+    vendor.qti.hardware.soter@1.0-impl \
+    vendor.qti.hardware.soter@1.0-service \
+    vendor.qti.hardware.vpp@1.1 \
+    vendor.qti.hardware.vpp@1.2 \
+    vendor.qti.hardware.vpp@1.3 \
+    vendor.qti.hardware.vpp@2.0 \
+    vendor.qti.ims.callcapability@1.0 \
     vendor.qti.ims.callcapability@1.0_vendor \
+    vendor.qti.ims.callcapabilityaidlservice-V1-ndk \
     vendor.qti.ims.callinfo@1.0 \
+    vendor.qti.ims.configaidlservice-V1-ndk \
+    vendor.qti.ims.configservice@1.0 \
+    vendor.qti.ims.configservice@1.1 \
+    vendor.qti.ims.connection@1.0 \
+    vendor.qti.ims.connectionaidlservice-V1-ndk \
     vendor.qti.ims.factory@1.0 \
     vendor.qti.ims.factory@1.1 \
+    vendor.qti.ims.factory@2.0 \
+    vendor.qti.ims.factory@2.1 \
+    vendor.qti.ims.factory@2.2 \
+    vendor.qti.ims.factoryaidlservice-V1-ndk \
     vendor.qti.ims.rcsconfig@1.0 \
     vendor.qti.ims.rcsconfig@1.1 \
     vendor.qti.ims.rcsconfig@2.0 \
     vendor.qti.ims.rcsconfig@2.1 \
+    vendor.qti.ims.rcssip@1.0 \
+    vendor.qti.ims.rcssip@1.1 \
+    vendor.qti.ims.rcssip@1.2 \
+    vendor.qti.ims.rcssipaidlservice-V1-ndk \
+    vendor.qti.ims.rcsuce@1.0 \
+    vendor.qti.ims.rcsuce@1.1 \
+    vendor.qti.ims.rcsuce@1.2 \
+    vendor.qti.ims.rcsuceaidlservice-V1-ndk \
+    vendor.qti.imsrtpservice@3.0 \
     vendor.qti.imsrtpservice@3.0-service-Impl \
     vendor.qti.imsrtpservice@3.0_vendor \
+    vendor.qti.imsrtpservice@3.1 \
     vendor.qti.latency@2.0 \
     vendor.qti.latency@2.1 \
     vendor_lib_rfsa_adsp_bm2n06_bin \
@@ -1082,130 +1206,5 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_misound_karaokemix_res_bin \
     vendor_lib_rfsa_adsp_misound_res_bin \
     vendor_lib_rfsa_adsp_misound_res_headphone_bin \
-    com.qualcomm.qti.dpm.api@1.0 \
-    fm_helium \
-    lib-imsvideocodec \
-    lib-imsvt \
-    lib-imsvtextutils \
-    lib-imsvtutils \
-    libdiag_system \
-    libdpmctmgr \
-    libdpmfdmgr \
-    libdpmframework \
-    libdpmtcm \
-    libfm-hci \
-    libimscamera_jni \
-    libimsmedia_jni \
-    vendor.qti.ImsRtpService-V1-ndk \
-    vendor.qti.diaghal@1.0 \
-    vendor.qti.hardware.dpmservice@1.0 \
-    vendor.qti.hardware.fm@1.0 \
-    vendor.qti.ims.callcapability@1.0 \
-    vendor.qti.ims.callcapabilityaidlservice-V1-ndk \
-    vendor.qti.ims.configaidlservice-V1-ndk \
-    vendor.qti.ims.configservice@1.0 \
-    vendor.qti.ims.configservice@1.1 \
-    vendor.qti.ims.connection@1.0 \
-    vendor.qti.ims.connectionaidlservice-V1-ndk \
-    vendor.qti.ims.factory@2.0 \
-    vendor.qti.ims.factory@2.1 \
-    vendor.qti.ims.factory@2.2 \
-    vendor.qti.ims.factoryaidlservice-V1-ndk \
-    vendor.qti.ims.rcssip@1.0 \
-    vendor.qti.ims.rcssip@1.1 \
-    vendor.qti.ims.rcssip@1.2 \
-    vendor.qti.ims.rcssipaidlservice-V1-ndk \
-    vendor.qti.ims.rcsuce@1.0 \
-    vendor.qti.ims.rcsuce@1.1 \
-    vendor.qti.ims.rcsuce@1.2 \
-    vendor.qti.ims.rcsuceaidlservice-V1-ndk \
-    vendor.qti.imsrtpservice@3.0 \
-    vendor.qti.imsrtpservice@3.1 \
-    CACertService \
-    CneApp \
-    IWlanService \
-    SoterService \
-    TimeService \
-    uimgbaservice \
-    HotwordEnrollmentOKGoogleHEXAGON_WIDEBAND \
-    HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
-    PowerOffAlarm \
-    QtiTelephony \
-    QtiTelephonyService \
-    dpmserviceapp \
-    ims \
-    qcrilmsgtunnel \
-    tcmclient \
-    uimgbalibrary \
-    uimgbamanagerlibrary \
-    uimservicelibrary \
-    com.android.hotwordenrollment.common.util \
-    com.qti.dpmframework \
-    dpmapi \
-    qcrilhook \
-    manifest_android.hardware.drm@1.3-service.widevine.xml \
-    manifest_vendor.xiaomi.hardware.mlipay.xml \
-    vendor.qti.diag.hal.service.xml \
-    vendor.qti.gnss@4.0-service.xml \
-    STFlashTool \
-    adpl \
-    adsprpcd \
-    batterysecret \
-    cdsprpcd \
-    cnd \
-    cnss-daemon \
-    diag-router \
-    dpmQmiMgr \
-    dspservice \
-    hvdcp_opti \
-    android.hardware.bluetooth@1.0-service-qti \
-    android.hardware.drm@1.3-service.widevine \
-    android.hardware.gatekeeper@1.0-service-qti \
-    android.hardware.keymaster@4.1-service-qti \
-    qcrilNrd \
-    vendor.display.color@1.0-service \
-    vendor.qti.hardware.alarm@1.0-service \
-    vendor.qti.hardware.capabilityconfigstore@1.0-service \
-    vendor.qti.hardware.qseecom@1.0-service \
-    vendor.qti.hardware.qteeconnector@1.0-service \
-    vendor.qti.hardware.sensorscalibrate@1.0-service \
-    vendor.qti.hardware.soter@1.0-service \
-    vendor.qti.media.c2@1.0-service \
-    ims_rtp_daemon \
-    imsdaemon \
-    init.qcom.sensors \
-    init.qti.chg_policy \
-    init.qti.qcv \
-    irsc_util \
-    loc_launcher \
-    lowi-server \
-    mi_thermald \
-    mlid \
-    mlipayd@1.1 \
-    msm_irqbalance \
-    mutualex \
-    netmgrd \
-    pd-mapper \
-    pm-proxy \
-    pm-service \
-    port-bridge \
-    power_off_alarm \
-    ppd \
-    qdcmss \
-    qmipriod \
-    qrtr-cfg \
-    qrtr-lookup \
-    qrtr-ns \
-    qseecomd \
-    qti \
-    qtigetprop \
-    qtisetprop \
-    rmt_storage \
-    sensors.qti \
-    shsusrd \
-    sscrpcd \
-    ssgtzd \
-    tftp_server \
-    time_daemon \
-    xtra-daemon \
-    dpmd
+    vulkan.adreno \
+    xtra-daemon
